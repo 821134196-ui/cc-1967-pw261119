@@ -1,0 +1,14 @@
+# Lean build artifacts
+.lake/
+/build/
+*.olean
+*.ilean
+*.trace
+*.c
+*.o
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/

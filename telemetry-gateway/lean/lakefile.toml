@@ -1,0 +1,10 @@
+name = "telemetry"
+version = "0.1.0"
+defaultTargets = ["telemetry"]
+
+[[lean_lib]]
+name = "Telemetry"
+
+[[lean_exe]]
+name = "telemetry"
+root = "Main"
